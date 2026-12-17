@@ -1,5 +1,6 @@
 streamlit
-numpy
+numPy
 keras
-PIL
+pillow
 matplotlib
+TensorFlow
